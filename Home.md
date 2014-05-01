@@ -2,4 +2,4 @@ Postman is a command-line utility for batch-sending email. Welcome to the Postma
 
 Pages:
 
-* [Usage](usage.md)
+* [Usage](Usage)
