@@ -1,0 +1,9 @@
+Postman reads attributes from a CSV file, injects them into provided templates, then mails them through an SMTP server.
+
+# CSV
+
+Provided CSV files must meet the following requirements:
+
+* Have a header column
+* Contain a column with a header that, when lowercased, matches "email". Ex. "Email"
+  * Emails to send to will be read from this column.
