@@ -38,9 +38,9 @@ ACME Corp
 ##### Advanced Example
 
 ```
-Hello {{.Name}}.
+Hello {{.Name}},
 
-{if .PreviousCustomer}}
+{{if .PreviousCustomer}}
 I see that you've done business with us before.
 {{else}}
 Would you be interested in doing business with us?
