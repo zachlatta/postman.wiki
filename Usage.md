@@ -35,7 +35,7 @@ Best regards,
 ACME Corp
 ```
 
-###### Advanced Example
+##### Advanced Example
 
 ```
 Hello {{.Name}}.
