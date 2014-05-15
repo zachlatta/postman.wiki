@@ -1,5 +1,3 @@
-![Analytics](https://ga-beacon.appspot.com/UA-34529482-6/postman/wiki/usage?pixel)
-
 Postman reads attributes from a CSV file, injects them into provided templates, then mails them through an SMTP server.
 
 ### CSV
@@ -50,3 +48,5 @@ Would you be interested in doing business with us?
 Best regards,
 ACME Corp
 ```
+
+![Analytics](https://ga-beacon.appspot.com/UA-34529482-6/postman/wiki/usage?pixel)
